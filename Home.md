@@ -1,4 +1,8 @@
-Welcome to the SnakeGame wiki!
+Welcome to the SnakeGame wiki! 🐍 
+
+## Game Overview
+
+- abdullah add here 
 
 ## Completeness of the Program
 The basic function of the program was considered complete except it does not show the final score to the player after the player lose the game and before the program being closed.
