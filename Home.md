@@ -23,13 +23,15 @@ The basic function of the program was considered complete except it does not sho
 
 ### Coding Standards 
 
-#### 1. Limit the use of global
+#### 1.  Limit the use of global
 Global variables could lead to difficulty during debugging or causes error. Do not use it unless necessary.
 
-#### 2.  Commenting the code
+#### 2.   Commenting the code
 Use XML documentation comments indicated by triple slashes. For example:
-/// <summary>
-/// This is the comment
-/// <summary>
 
-#### 3.Naming conventions
+_/// &lt;summary&gt;_  
+_/// This is the comment_  
+_/// &lt;summary&gt;_
+
+
+#### 3. Naming conventions
