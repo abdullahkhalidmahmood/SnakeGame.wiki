@@ -53,4 +53,34 @@ Avoid using Hungarian notation, Screaming Caps, Abbreviation, Underscore in any 
 |Abbreviation|User usrGrp, Project empProj|
 |Underscore|DateTime expired_date|
 
+#### 4. Indentation 
+* There must be a space after giving comma between arguments or parameters. Give space before and after arithmetic symbols to make it much readable.
+
+   _Name("Abdullah",[space] "Sharonne",[space] "Yeat")_   
+   ```
+   Name("Abdullah, "Sharonne", "Yeat");
+   ```
+   _age[space] = [space]2 [space]+[space] 1;_
+   ```c#
+   age = 2 + 1;
+   ```
+
+* Each nested block should have proper indentation and spacing. 
+* All the braces should start from a new line, code following start from new line after the brace.
+```C#
+   namespace Project  
+   {  
+      class SnakeGame  
+      {  
+         public string food, wall;  
+
+         public SnakeGame()  
+         {  
+            food = "Banana";
+            wall = "Brick";  
+         }  
+      }  
+   }  
+```
+
 
