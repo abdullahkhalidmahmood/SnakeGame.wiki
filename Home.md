@@ -35,3 +35,22 @@ _/// &lt;summary&gt;_
 
 
 #### 3. Naming conventions
+Use only **PascalCase** and **camelCase** notation. Do use noun phrase for naming, for example shape instead of shapes. 
+|Object|Notation|Do|Don't|
+|---|---|---|---|
+|Class/Method|PascalCase|public class LoginActivity { }|public class login_Activity { }|
+|Constructor|PascalCase|public class UserAccount { }|public class user_account { }|
+|Local variables|camelCase|string lastName;|string LastName;|
+|Field name|camelCase|private DateTime currentDate;|private DateTime current_date;|
+|Properties|PascalCase|public int BallCount { }| public int ballCount { }|
+|Enum type|PascalCase|enum WeekDays { }|enum weekdays { }|
+
+Avoid using Hungarian notation, Screaming Caps, Abbreviation, Underscore in any identifiers.
+|Identification Type|Examples|
+|---|---|
+|Hungarian|int iNumber, string strName|
+|Screaming Caps| int AGE, string Name|
+|Abbreviation|User usrGrp, Project empProj|
+|Underscore|DateTime expired_date|
+
+
