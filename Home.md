@@ -2,7 +2,7 @@ Welcome to the SnakeGame wiki! 🐍
 
 # Game Overview
 
-- abdullah add here 
+The classic snake is a common video game name which had millions of people addicted to it whether it’s your computer or your smart phone. The game out in the late 90’s from an arcade board game. The main objective of this game is to feed the snake as it grows at various locations avoiding obstacles along the way. The snake game became quite popular when it came out in the early Nokia cell phones with different difficulty levels such as easy mode, medium mode and hard mode. Each mode making the speed of the snake faster and the food becoming smaller. Later on, the game also had different gaming arenas such as unbounded mode did not result in snake dying even if it hits the wall whereas bounded mode would kill the snake if it hits the wall and the player receives their final score on the screen.
 
 # Project Details
 
