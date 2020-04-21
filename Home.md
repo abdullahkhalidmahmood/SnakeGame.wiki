@@ -49,7 +49,7 @@ Use only **PascalCase** and **camelCase** notation. Do use noun phrase for namin
 |Identification Type|Examples|
 |---|---|
 |Hungarian|int iNumber, string strName|
-|Screaming Caps| int AGE, string Name|
+|Screaming Caps| int AGE, string NAME|
 |Abbreviation|User usrGrp, Project empProj|
 |Underscore|DateTime expired_date|
 
